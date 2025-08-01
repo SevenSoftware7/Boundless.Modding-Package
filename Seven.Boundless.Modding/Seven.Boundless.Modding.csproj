@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Nullable>enable</Nullable>
+
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <CopyAllFiles>true</CopyAllFiles>
+    <RootNamespace>Seven.Boundless.Modding</RootNamespace>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <DebugType>portable</DebugType>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <Title>Seven.Boundless.Modding</Title>
+    <Version>0.0.0</Version>
+    <Description />
+    <Authors>Seven</Authors>
+
+    <PackageId>Seven.Boundless.Modding</PackageId>
+    <PackageReleaseNotes>Seven.Boundless.Modding release.</PackageReleaseNotes>
+    <!-- <PackageIcon>icon.png</PackageIcon> -->
+    <PackageTags />
+    <!-- <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile> -->
+    <PackageProjectUrl>https://github.com/SevenSoftware7/Boundless.Modding-Package</PackageProjectUrl>
+
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>git@github.com:SevenSoftware7/Boundless.Modding-Package.git</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- <None Include="../README.md" Pack="true" PackagePath="\" />
+    <None Include="../LICENSE" Pack="true" PackagePath="\" />
+    <None Include="./icon.png" Pack="true" PackagePath="" /> -->
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Seven.Boundless.Utility" Version="0.1.1" />
+    <!-- <ProjectReference Include="../../Boundless.Utility/Seven.Boundless.Utility/Seven.Boundless.Utility.csproj" /> -->
+    <PackageReference Include="Seven.Boundless.Persistence" Version="0.0.1" />
+
+    <PackageReference Include="YamlDotNet" Version="16.2.0" />
+  </ItemGroup>
+
+</Project>
