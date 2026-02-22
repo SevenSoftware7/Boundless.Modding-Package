@@ -1,0 +1,2 @@
+@echo off
+.\Seven.Boundless.Modding.Packager\bin\Release\net8.0\Seven.Boundless.Modding.Packager.exe -P "C:\Users\spagh\Documents\Code\EndlessTwilight\project.godot" -g "F:\Software\Godot\Godot_v4.4.1-stable_mono_win64\Godot_v4.4.1-stable_mono_win64.exe" -o "./mod" -p

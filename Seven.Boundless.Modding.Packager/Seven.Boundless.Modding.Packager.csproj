@@ -1,0 +1,53 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Nullable>enable</Nullable>
+
+    <OutputType>Exe</OutputType>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>boundless-mod</ToolCommandName>
+    <DisableMSBuildAssemblyCopyCheck>true</DisableMSBuildAssemblyCopyCheck>
+
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <CopyAllFiles>true</CopyAllFiles>
+    <RootNamespace>Seven.Boundless.Modding.Packager</RootNamespace>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <Title>Seven.Boundless.Modding.Packager</Title>
+    <Version>0.0.1</Version>
+    <Description />
+    <Authors>Seven</Authors>
+
+    <PackageId>Seven.Boundless.Modding.Packager</PackageId>
+    <PackageReleaseNotes>Seven.Boundless.Modding.Packager release.</PackageReleaseNotes>
+    <!-- <PackageIcon>icon.png</PackageIcon> -->
+    <PackageTags />
+    <!-- <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile> -->
+    <PackageProjectUrl>https://github.com/SevenSoftware7/Boundless.Modding-Package</PackageProjectUrl>
+
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>git@github.com:SevenSoftware7/Boundless.Modding-Package.git</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- <None Include="../README.md" Pack="true" PackagePath="\" />
+    <None Include="../LICENSE" Pack="true" PackagePath="\" />
+    <None Include="./icon.png" Pack="true" PackagePath="" /> -->
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Seven.Boundless.Modding/Seven.Boundless.Modding.csproj" />
+
+    <PackageReference Include="Seven.Boundless.Utility" Version="0.1.1" />
+    <!-- <ProjectReference Include="../../Boundless.Utility/Seven.Boundless.Utility/Seven.Boundless.Utility.csproj" /> -->
+
+    <PackageReference Include="Microsoft.Build" Version="17.14.8" />
+    <PackageReference Include="Microsoft.Build.Locator" Version="1.9.1" />
+    <PackageReference Include="Microsoft.Build.Utilities.Core" Version="17.14.8" />
+    <PackageReference Include="System.CommandLine" Version="2.0.0-beta4.22272.1" />
+  </ItemGroup>
+
+</Project>
